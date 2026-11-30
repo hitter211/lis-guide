@@ -279,6 +279,8 @@
 > 这张表只回答「大概多少」，不回答「为什么这家贵三倍」。报价的构成逻辑、以及怎么把自己的范围写成可以横向比的分项清单，见 [LIS 系统多少钱：一张报价单里，你到底在为什么付钱](docs/lis-xitong-duoshaoqian-baojia-chaijie.md)。
 >
 > 社区卫生服务中心、乡镇卫生院这类基层机构，预算结构和采购路径都不一样，单独写在：[社区卫生服务中心 LIS 系统多少钱：基层预算怎么花在刀刃上](docs/shequ-yiyuan-lis-jiage-yusuan.md)。
+>
+> 要过电子病历 4 级的医院，预算结构由接口和字典主导，单独拆在：[医院过电子病历 4 级需要投资多少：钱花在接口、字典和决策支持上](docs/dianzibingli-4ji-touzi-yusuan.md)。
 
 ---
 
@@ -336,6 +338,7 @@
 **价格与预算**
 - [LIS 系统多少钱：一张报价单里，你到底在为什么付钱](docs/lis-xitong-duoshaoqian-baojia-chaijie.md)
 - [社区卫生服务中心 LIS 系统多少钱：基层预算怎么花在刀刃上](docs/shequ-yiyuan-lis-jiage-yusuan.md)
+- [医院过电子病历 4 级需要投资多少：钱花在接口、字典和决策支持上](docs/dianzibingli-4ji-touzi-yusuan.md)
 
 **合规与评审**
 - [ISO 15189 系统自查清单（17 项）](docs/iso15189-zicha-qingdan.md)
