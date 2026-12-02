@@ -62,6 +62,8 @@
 
 **一句话原则**：**别买超出你体量两级以上的系统。** 卫生院买三甲版，结果一定是"功能 80% 用不上、培训三个月、第二年不续维护"。
 
+> 乡镇卫生院的采购路径和协作关系与城市社区不同——县乡一体化下，选"本院独立系统"还是"县级平台的乡镇节点"，直接决定后面所有选型与预算结构。单独写在：[乡镇卫生院检验科系统怎么建：县乡一体化下的五种路径与预算边界](docs/xiangzhen-weishengyuan-jianyan-xitong.md)。
+
 ---
 
 ## 三、五条建设路径对比
@@ -340,6 +342,7 @@
 **价格与预算**
 - [LIS 系统多少钱：一张报价单里，你到底在为什么付钱](docs/lis-xitong-duoshaoqian-baojia-chaijie.md)
 - [社区卫生服务中心 LIS 系统多少钱：基层预算怎么花在刀刃上](docs/shequ-yiyuan-lis-jiage-yusuan.md)
+- [乡镇卫生院检验科系统怎么建：县乡一体化下的五种路径与预算边界](docs/xiangzhen-weishengyuan-jianyan-xitong.md)
 - [医院过电子病历 4 级需要投资多少：钱花在接口、字典和决策支持上](docs/dianzibingli-4ji-touzi-yusuan.md)
 
 **合规与评审**
