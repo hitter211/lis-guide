@@ -217,6 +217,7 @@
 > 17 项自查清单（可打印）：[ISO 15189 系统自查清单](docs/iso15189-zicha-qingdan.md)
 > 把条款翻译成能验收的招标参数：[ISO 15189 对 LIS 系统到底要什么](docs/iso15189-lis-xuqiu-yanshou.md)
 > 系统故障时标本怎么继续走、评审要翻的六张记录：[检验科信息系统应急预案怎么写](docs/jianyan-xinxi-xitong-yingji-yuan.md)
+> 评审前每个阶段该做什么、系统侧要交出什么：[ISO 15189 评审准备倒计时路线图](docs/iso15189-pingshen-zhunbei-luxian.md)
 
 ### 10.2 电子病历应用水平分级 4 级
 
@@ -349,6 +350,7 @@
 **合规与评审**
 - [ISO 15189 系统自查清单（17 项）](docs/iso15189-zicha-qingdan.md)
 - [ISO 15189 对 LIS 系统到底要什么：把条款翻译成能验收的需求清单](docs/iso15189-lis-xuqiu-yanshou.md)
+- [检验科 ISO 15189 评审准备：从申请到现场评审的倒计时路线图](docs/iso15189-pingshen-zhunbei-luxian.md)
 - [检验科信息系统应急预案：评审要的不是文件，是六张记录](docs/jianyan-xinxi-xitong-yingji-yuan.md)
 - [电子病历 4 级 检验相关实证项对照](docs/dianzibingli-4ji-jianyan-duizhao.md)
 
