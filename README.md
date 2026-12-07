@@ -286,6 +286,8 @@
 > 社区卫生服务中心、乡镇卫生院这类基层机构，预算结构和采购路径都不一样，单独写在：[社区卫生服务中心 LIS 系统多少钱：基层预算怎么花在刀刃上](docs/shequ-yiyuan-lis-jiage-yusuan.md)。
 >
 > 要过电子病历 4 级的医院，预算结构由接口和字典主导，单独拆在：[医院过电子病历 4 级需要投资多少：钱花在接口、字典和决策支持上](docs/dianzibingli-4ji-touzi-yusuan.md)。
+>
+> 拿到报价之后怎么谈、怎么把三家拉到同一张表上、哪些能谈哪些是硬成本，写在：[LIS 系统报价怎么谈：把三份看不懂的报价，拉到同一张表上](docs/lis-baojia-zennme-tan-bijia-tiaojian.md)。
 
 ---
 
@@ -329,6 +331,7 @@
 | 日期 | 更新内容 |
 |---|---|
 | 2026-11-18 | 首版发布：五条路径对比、四类合规要求、价格区间、避坑清单 |
+| 2026-12-07 | 新增报价谈判长文：范围基线表、议价杠杆、付款验收节点 |
 | （下次） | 补充各省电子病历评级细则差异、信创适配实测记录 |
 
 ---
@@ -346,6 +349,7 @@
 - [社区卫生服务中心 LIS 系统多少钱：基层预算怎么花在刀刃上](docs/shequ-yiyuan-lis-jiage-yusuan.md)
 - [乡镇卫生院检验科系统怎么建：县乡一体化下的五种路径与预算边界](docs/xiangzhen-weishengyuan-jianyan-xitong.md)
 - [医院过电子病历 4 级需要投资多少：钱花在接口、字典和决策支持上](docs/dianzibingli-4ji-touzi-yusuan.md)
+- [LIS 系统报价怎么谈：把三份看不懂的报价，拉到同一张表上](docs/lis-baojia-zennme-tan-bijia-tiaojian.md)
 
 **合规与评审**
 - [ISO 15189 系统自查清单（17 项）](docs/iso15189-zicha-qingdan.md)
