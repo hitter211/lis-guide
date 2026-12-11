@@ -221,6 +221,7 @@
 > 系统故障时标本怎么继续走、评审要翻的六张记录：[检验科信息系统应急预案怎么写](docs/jianyan-xinxi-xitong-yingji-yuan.md)
 > 评审前每个阶段该做什么、系统侧要交出什么：[ISO 15189 评审准备倒计时路线图](docs/iso15189-pingshen-zhunbei-luxian.md)
 > 室内质控与室间质评在系统里怎么配、失控怎么闭环：[ISO 15189 室内质控与室间质评落地](docs/iso15189-shinei-shijian-zhikong-luodi.md)
+> 改配置、改模板、升版本怎么留痕才经得起飞检：[检验科信息系统变更申请单](docs/jianyan-xinxi-xitong-biangeng-shenqingdan.md)
 
 ### 10.2 电子病历应用水平分级 4 级
 
@@ -340,6 +341,7 @@
 | 2026-12-08 | 新增私有化部署长文：真假私有化辨识、信创六项适配、等保留痕、上线前六项实测 |
 | 2026-12-09 | 新增付费模式决策长文：买断 vs 订阅五年总账、四种情况选型、四个隐性成本、合同五条 |
 | 2026-12-10 | 新增质控落地长文：室内质控四件事、室间质评三件事、验收对照表、选型五问、三个常见坑 |
+| 2026-12-11 | 新增变更申请单长文：五种必走单子的变更、十个必备字段、六步流程、三个常见坑、系统四项配合 |
 | （下次） | 补充各省电子病历评级细则差异、信创适配实测记录 |
 
 ---
@@ -366,6 +368,7 @@
 - [检验科 ISO 15189 评审准备：从申请到现场评审的倒计时路线图](docs/iso15189-pingshen-zhunbei-luxian.md)
 - [ISO 15189 室内质控与室间质评：LIS 里到底该怎么配、失控怎么闭环](docs/iso15189-shinei-shijian-zhikong-luodi.md)
 - [检验科信息系统应急预案：评审要的不是文件，是六张记录](docs/jianyan-xinxi-xitong-yingji-yuan.md)
+- [检验科信息系统变更申请单：改配置、模板、版本怎么留痕才经得起飞检](docs/jianyan-xinxi-xitong-biangeng-shenqingdan.md)
 - [电子病历 4 级 检验相关实证项对照](docs/dianzibingli-4ji-jianyan-duizhao.md)
 - [LIS 系统私有化部署：数据到底落在谁的机器上](docs/lis-xitong-siyouhua-bushu.md)
 
