@@ -225,6 +225,7 @@
 > 改配置、改模板、升版本怎么留痕才经得起飞检：[检验科信息系统变更申请单](docs/jianyan-xinxi-xitong-biangeng-shenqingdan.md)
 > 一次故障演练怎么设计场景、注入故障、观察评估、闭环整改：[检验科信息系统故障应急演练脚本](docs/jianyan-xinxi-xitong-guzhang-yingji-yanlian-jiaoben.md)
 > 失控发生后那张表怎么填、从发现到关闭的六步与患者结果影响评估：[室内质控失控处理记录表](docs/shinei-zhikong-shikong-chuli-jilubiao.md)
+> 检验结果互认考什么、系统侧要交出哪些证据：[检验结果互认质量与技术考核评估表](docs/jianyan-jieguo-huren-kaohe-pinggu-biao.md)
 
 ### 10.2 电子病历应用水平分级 4 级
 
@@ -350,6 +351,7 @@
 | 2026-12-15 | 新增电子病历 4 级申报时间线长文：四阶段交付物、三类证据、六个高频扣分点、三步排期 |
 | 2026-12-16 | 新增室内质控失控处理记录表长文：九栏字段、失控六步闭环、患者结果影响评估、LIS 电子化留痕 |
 | 2026-12-17 | 新增招标参数长文：七块参数清单、可判定句式、六种排他写法、合规措辞边界、三个高频坑 |
+| 2026-12-18 | 新增检验结果互认考核评估表长文：质量/技术两类判定项、证据来源、系统侧四项配合、五个常见坑 |
 | （下次） | 补充各省电子病历评级细则差异、信创适配实测记录 |
 
 ---
@@ -380,6 +382,7 @@
 - [检验科信息系统变更申请单：改配置、模板、版本怎么留痕才经得起飞检](docs/jianyan-xinxi-xitong-biangeng-shenqingdan.md)
 - [检验科信息系统故障应急演练脚本：从场景设计到复盘闭环](docs/jianyan-xinxi-xitong-guzhang-yingji-yanlian-jiaoben.md)
 - [室内质控失控处理记录表：从发现到关闭的全过程](docs/shinei-zhikong-shikong-chuli-jilubiao.md)
+- [检验结果互认质量与技术考核评估表：把"能不能认"变成能打分的表](docs/jianyan-jieguo-huren-kaohe-pinggu-biao.md)
 - [电子病历 4 级 检验相关实证项对照](docs/dianzibingli-4ji-jianyan-duizhao.md)
 - [电子病历 4 级申报时间线：检验科和 LIS 每个阶段要交什么](docs/dianzibingli-4ji-shenbao-shijianxian.md)
 - [LIS 系统私有化部署：数据到底落在谁的机器上](docs/lis-xitong-siyouhua-bushu.md)
