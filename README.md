@@ -245,6 +245,7 @@
 
 > 逐条对照表：[电子病历 4 级 检验相关实证项对照](docs/dianzibingli-4ji-jianyan-duizhao.md)
 > 从申报到现场核查的时间线、LIS 分阶段交付物与六个高频扣分点：[电子病历 4 级申报时间线：检验科和 LIS 每个阶段要交什么](docs/dianzibingli-4ji-shenbao-shijianxian.md)
+> 基本项不申报或不达标的后果与补救决策：[电子病历 4 级「基本项」不申报会怎么样](docs/dianzibingli-4ji-jibenxiang-bushibao.md)
 
 ### 10.3 信创 / 国产化
 
@@ -352,6 +353,7 @@
 | 2026-12-16 | 新增室内质控失控处理记录表长文：九栏字段、失控六步闭环、患者结果影响评估、LIS 电子化留痕 |
 | 2026-12-17 | 新增招标参数长文：七块参数清单、可判定句式、六种排他写法、合规措辞边界、三个高频坑 |
 | 2026-12-18 | 新增检验结果互认考核评估表长文：质量/技术两类判定项、证据来源、系统侧四项配合、五个常见坑 |
+| 2026-12-21 | 新增电子病历 4 级基本项长文：基本项与选择项之别、三层后果、检验科三类坑、四步补救决策、五个常见问答 |
 | （下次） | 补充各省电子病历评级细则差异、信创适配实测记录 |
 
 ---
@@ -385,6 +387,7 @@
 - [检验结果互认质量与技术考核评估表：把"能不能认"变成能打分的表](docs/jianyan-jieguo-huren-kaohe-pinggu-biao.md)
 - [电子病历 4 级 检验相关实证项对照](docs/dianzibingli-4ji-jianyan-duizhao.md)
 - [电子病历 4 级申报时间线：检验科和 LIS 每个阶段要交什么](docs/dianzibingli-4ji-shenbao-shijianxian.md)
+- [电子病历 4 级「基本项」不申报会怎么样：后果与补救决策](docs/dianzibingli-4ji-jibenxiang-bushibao.md)
 - [LIS 系统私有化部署：数据到底落在谁的机器上](docs/lis-xitong-siyouhua-bushu.md)
 
 **合作**
