@@ -197,6 +197,7 @@
 > 民营医院选 LIS 和公立医院不是一套逻辑：没有信息科、HIS 不在自己手里、老板要算回报。对比方法见 [民营医院 LIS 系统哪家好：别看品牌排名，先比这 6 张表](docs/minying-yiyuan-lis-najiha-duibi.md)。
 > 「十大厂家排名」为什么不可信、怎么自己筛出短名单，见 [LIS 系统厂家排名怎么看：一份写明评选标准与短板的客观对照](docs/lis-changjia-paiming-keguan-duizhao.md)。
 > 招标文件里的技术参数怎么写得能验收、不排他：七块清单、可判定句式、六种排他写法自查，见 [LIS 系统招标参数怎么写：一份能验收、不排他的技术规格清单](docs/lis-zhaobiao-canshu.md)。
+> 免费试用和演示怎么试出真东西：四样准备、60 分钟脚本、七项判定表与 POC 退出交付物，见 [LIS 系统免费试用怎么试才不白试](docs/lis-xitong-mianfei-shiyong-shiyong-qingdan.md)。
 
 ---
 
@@ -361,6 +362,7 @@
 | 2026-12-22 | 新增电子病历 4 级远程评审长文：四类证据室、七十二小时彩排、六步线上演示、六个高频失分点、五个问答 |
 | 2026-12-23 | 新增诊所检验系统长文：三类闭环边界、单机与联网路径、轻量版四项底线、升级触发条件、五个问答 |
 | 2026-12-24 | 新增本地部署价格长文：两张账单拆分、五个价格变量、报价单八行核价、三种部署落点、三个常见坑 |
+| 2026-12-25 | 新增免费试用长文：免费边界、四项准备、60 分钟脚本、七项判定表、五个常见坑与五条问答 |
 | （下次） | 补充各省电子病历评级细则差异、信创适配实测记录 |
 
 ---
@@ -374,6 +376,7 @@
 - [LIS 系统厂家排名怎么看：一份写明评选标准与短板的客观对照](docs/lis-changjia-paiming-keguan-duizhao.md)
 - [LIS 系统招标参数怎么写：一份能验收、不排他的技术规格清单](docs/lis-zhaobiao-canshu.md)
 - [诊所检验系统怎么选：单机够用还是必须联网，先把边界划清楚](docs/zhensuo-jianyan-xitong-qingliang-vs-lianwang.md)
+- [LIS 系统免费试用怎么试才不白试：用本院真实清单跑一遍 60 分钟验收](docs/lis-xitong-mianfei-shiyong-shiyong-qingdan.md)
 
 **价格与预算**
 - [LIS 系统多少钱：一张报价单里，你到底在为什么付钱](docs/lis-xitong-duoshaoqian-baojia-chaijie.md)
