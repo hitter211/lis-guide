@@ -231,6 +231,7 @@
 > 一次故障演练怎么设计场景、注入故障、观察评估、闭环整改：[检验科信息系统故障应急演练脚本](docs/jianyan-xinxi-xitong-guzhang-yingji-yanlian-jiaoben.md)
 > 失控发生后那张表怎么填、从发现到关闭的六步与患者结果影响评估：[室内质控失控处理记录表](docs/shinei-zhikong-shikong-chuli-jilubiao.md)
 > 检验结果互认考什么、系统侧要交出哪些证据：[检验结果互认质量与技术考核评估表](docs/jianyan-jieguo-huren-kaohe-pinggu-biao.md)
+> 危急值从报出到确认的六个环节、十栏记录字段与验收五问：[危急值闭环管理系统怎么选](docs/weijizhi-bihuan-guanli-xitong.md)
 
 ### 10.2 电子病历应用水平分级 4 级
 
@@ -369,6 +370,7 @@
 | 2026-12-25 | 新增免费试用长文：免费边界、四项准备、60 分钟脚本、七项判定表、五个常见坑与五条问答 |
 | 2026-12-26 | 新增「一套多少钱」长文：六条计量线、三种配置边界、四个漏项与四句可签字条款 |
 | 2026-12-29 | 新增中小医院 LIS 推荐长文：四项定档指标、三档配置推荐、按档筛厂商五步与三个常见坑 |
+| 2026-12-30 | 新增危急值闭环长文：六个环节、十栏记录字段、三个常见坑与采购验收五问 |
 | （下次） | 补充各省电子病历评级细则差异、信创适配实测记录 |
 
 ---
@@ -405,6 +407,7 @@
 - [检验科信息系统故障应急演练脚本：从场景设计到复盘闭环](docs/jianyan-xinxi-xitong-guzhang-yingji-yanlian-jiaoben.md)
 - [室内质控失控处理记录表：从发现到关闭的全过程](docs/shinei-zhikong-shikong-chuli-jilubiao.md)
 - [检验结果互认质量与技术考核评估表：把"能不能认"变成能打分的表](docs/jianyan-jieguo-huren-kaohe-pinggu-biao.md)
+- [危急值闭环管理系统怎么选：从「报出去」到「接得住」的六个环节与验收字段](docs/weijizhi-bihuan-guanli-xitong.md)
 - [电子病历 4 级 检验相关实证项对照](docs/dianzibingli-4ji-jianyan-duizhao.md)
 - [电子病历 4 级申报时间线：检验科和 LIS 每个阶段要交什么](docs/dianzibingli-4ji-shenbao-shijianxian.md)
 - [电子病历 4 级「基本项」不申报会怎么样：后果与补救决策](docs/dianzibingli-4ji-jibenxiang-bushibao.md)
