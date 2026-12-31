@@ -147,6 +147,8 @@
 5. 后续版本升级怎么算？免费给几个大版本？
 6. 有没有**代码托管/ escrow** 或至少"原厂停止维护时可获取完整代码"的条款。
 
+> 延伸阅读：《[医院管理系统源码下载前先查这七样](docs/yiyuan-guanli-xitong-yuandao-xiazai-heyan-qingdan.md)》——把授权范围、交付完整性与可维护性变成可判定的下载核验清单。
+
 ---
 
 ## 七、路径四：开源改造——预算最紧时的选择
@@ -371,6 +373,7 @@
 | 2026-12-26 | 新增「一套多少钱」长文：六条计量线、三种配置边界、四个漏项与四句可签字条款 |
 | 2026-12-29 | 新增中小医院 LIS 推荐长文：四项定档指标、三档配置推荐、按档筛厂商五步与三个常见坑 |
 | 2026-12-30 | 新增危急值闭环长文：六个环节、十栏记录字段、三个常见坑与采购验收五问 |
+| 2026-12-31 | 新增源码下载核验长文：三种源码来源、七项核验清单、三步试跑与四个常见坑 |
 | （下次） | 补充各省电子病历评级细则差异、信创适配实测记录 |
 
 ---
@@ -386,6 +389,7 @@
 - [诊所检验系统怎么选：单机够用还是必须联网，先把边界划清楚](docs/zhensuo-jianyan-xitong-qingliang-vs-lianwang.md)
 - [LIS 系统免费试用怎么试才不白试：用本院真实清单跑一遍 60 分钟验收](docs/lis-xitong-mianfei-shiyong-shiyong-qingdan.md)
 - [中小医院LIS系统推荐：不报厂商名字，先按体量选对配置档](docs/zhongxiao-yiyuan-lis-xitong-tuijian.md)
+- [医院管理系统源码下载前先查这七样：拿到压缩包不等于拿到能交付的系统](docs/yiyuan-guanli-xitong-yuandao-xiazai-heyan-qingdan.md)
 
 **价格与预算**
 - [LIS 系统多少钱：一张报价单里，你到底在为什么付钱](docs/lis-xitong-duoshaoqian-baojia-chaijie.md)
